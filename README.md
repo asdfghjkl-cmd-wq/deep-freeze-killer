@@ -75,3 +75,4 @@ FILE_OBJECT 在 +0x30），以及密码解码首步要保留完整 32 位 seed�
   签名状态 Valid，签名者 MICRO-STAR INTERNATIONAL CO., LTD.），已直接解码为 `bin\RTCore64.sys`（14024 字节）；
   另保留 `bin\RTCore64.b64` 作为备份，方便宿主机安全软件删除 `.sys` 后再解码。
 - 仅用于隔离 VM 实验/授权测试环境。
+- 仅允许学习使用
